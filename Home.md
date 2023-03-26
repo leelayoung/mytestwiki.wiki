@@ -1,21 +1,21 @@
 Welcome to the mytestwiki wiki!
 
-#주천고 
+# 주천고 
 
-*[(1) 주천고등학교 테스트 위키1](page_주천고1)
-*[(2) 주천고등학교 테스트 위키2](page_주천고2)
-*[(3) 주천고등학교 테스트 위키3](page_주천고3)
+* [(1) 주천고등학교 테스트 위키1](page_주천고1)
+* [(2) 주천고등학교 테스트 위키2](page_주천고2)
+* [(3) 주천고등학교 테스트 위키3](page_주천고3)
 
 
 page_주천고1
 
-#참고 자료
+# 참고 자료
 
-*[위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
-*[SW 교육포탈 EBS 이솦](https://www.ebssw.kr/)
+* [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
+* [SW 교육포탈 EBS 이솦](https://www.ebssw.kr/)
 
 
-#수업 자료
+# 수업 자료
 
 1. 나는 누구인가?
 
